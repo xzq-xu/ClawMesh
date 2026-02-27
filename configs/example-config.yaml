@@ -1,0 +1,7 @@
+# ClawMesh client config example
+# This file is created by `clawmesh login` at ~/.clawmesh/config.yaml
+
+server: nats://localhost:4222
+bot_id: my_bot
+department: rd
+token: ""

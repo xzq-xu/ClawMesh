@@ -1,0 +1,40 @@
+services:
+  nats:
+    image: nats:2.10-alpine
+    command:
+      - "--jetstream"
+      - "--config"
+      - "/etc/nats/nats-server.conf"
+    ports:
+      - "4222:4222"   # NATS client
+      - "8222:8222"   # HTTP monitoring
+    volumes:
+      - ./configs/nats-server.conf:/etc/nats/nats-server.conf:ro
+      - nats-data:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:8222/healthz"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+
+  archiver:
+    build:
+      context: .
+      target: archiver
+    ports:
+      - "8383:8383"
+    environment:
+      CLAWMESH_NATS_URL: "nats://nats:4222"
+      CLAWMESH_DB_PATH: "/data/archive.db"
+      CLAWMESH_API_PORT: "8383"
+    volumes:
+      - archiver-data:/data
+    depends_on:
+      nats:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  nats-data:
+  archiver-data:
