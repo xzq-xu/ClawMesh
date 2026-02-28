@@ -1,6 +1,6 @@
 #!/bin/bash
 # ClawMesh one-line installer
-# Usage: curl -sSL https://raw.githubusercontent.com/NoDeskAI/ClawMesh/main/scripts/install.sh | bash
+# Usage: curl -sSL https://raw.githubusercontent.com/xzq-xu/ClawMesh/master/scripts/install.sh | bash
 #
 # Priority: uv tool install (isolated) > pip install --user (fallback)
 # For zero-install usage, just run: uvx clawmesh <command>

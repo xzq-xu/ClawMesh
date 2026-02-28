@@ -1,6 +1,6 @@
 [project]
 name = "clawmesh"
-version = "0.1.0"
+version = "0.1.1"
 description = "Minimal distributed communication bus for AI Agents"
 readme = "README.md"
 license = { text = "Apache-2.0" }
@@ -43,9 +43,9 @@ clawmesh-archiver = "clawmesh.archiver:main"
 clawmesh-observer = "clawmesh.observer.app:main"
 
 [project.urls]
-Homepage = "https://github.com/NoDeskAI/ClawMesh"
-Repository = "https://github.com/NoDeskAI/ClawMesh"
-Issues = "https://github.com/NoDeskAI/ClawMesh/issues"
+Homepage = "https://github.com/xzq-xu/ClawMesh"
+Repository = "https://github.com/xzq-xu/ClawMesh"
+Issues = "https://github.com/xzq-xu/ClawMesh/issues"
 
 [build-system]
 requires = ["hatchling"]

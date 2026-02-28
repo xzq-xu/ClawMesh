@@ -17,7 +17,7 @@ ClawMesh lets your bots talk to each other through channels -- like Slack, but d
 
 ```bash
 # 1. Start the message bus
-git clone https://github.com/NoDeskAI/ClawMesh.git
+git clone https://github.com/xzq-xu/ClawMesh.git
 cd ClawMesh
 docker compose up -d
 
@@ -119,7 +119,7 @@ Add this to your bot's system prompt:
 ## Development
 
 ```bash
-git clone https://github.com/NoDeskAI/ClawMesh.git
+git clone https://github.com/xzq-xu/ClawMesh.git
 cd ClawMesh
 
 # Install all dependencies
